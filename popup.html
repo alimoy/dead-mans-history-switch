@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>历史记录死手开关</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark" aria-hidden="true">24</div>
+        <div>
+          <p class="eyebrow">DEAD MAN'S SWITCH</p>
+          <h1>历史记录死手开关</h1>
+        </div>
+        <label class="switch" title="启用或停用自动清理">
+          <input id="enabled" type="checkbox" aria-label="启用自动清理">
+          <span></span>
+        </label>
+      </header>
+
+      <section id="statusCard" class="status-card loading" aria-live="polite">
+        <div class="status-row">
+          <span class="status-dot"></span>
+          <span id="statusText">正在读取状态…</span>
+        </div>
+        <p id="countdown" class="countdown">--:--:--</p>
+        <p id="deadline" class="detail">—</p>
+      </section>
+
+      <button id="reset" class="primary" type="button">我还活着 · 重新计时</button>
+
+      <dl class="facts">
+        <div>
+          <dt>最后活动</dt>
+          <dd id="lastSeen">—</dd>
+        </div>
+        <div>
+          <dt>上次清理</dt>
+          <dd id="lastCleared">从未</dd>
+        </div>
+        <div>
+          <dt>上次填充</dt>
+          <dd id="lastDecoyCount">0 条</dd>
+        </div>
+      </dl>
+
+      <section class="settings" aria-labelledby="triggerHeading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">TRIGGER</p>
+            <h2 id="triggerHeading">触发条件</h2>
+          </div>
+          <span class="save-hint">保存后重新计时</span>
+        </div>
+
+        <label class="field-label" for="domains">监控网站域名</label>
+        <textarea id="domains" rows="3" spellcheck="false" placeholder="pornhub.com&#10;example.com"></textarea>
+        <p class="field-help">每行一个域名；访问任一域名或其子域名都会续期。</p>
+
+        <label class="field-label" for="triggerValue">多长时间未访问后触发</label>
+        <div class="duration-row">
+          <input id="triggerValue" type="number" min="1" step="1" inputmode="numeric">
+          <select id="triggerUnit">
+            <option value="minutes">分钟</option>
+            <option value="hours">小时</option>
+            <option value="days">天</option>
+          </select>
+        </div>
+
+        <div class="decoy-row">
+          <div>
+            <label class="field-label inline-label" for="decoyEnabled">清理后填充学习记录</label>
+            <p class="field-help">随机写入公开课、TED 和 AI 学习页面。</p>
+          </div>
+          <label class="switch compact">
+            <input id="decoyEnabled" type="checkbox" aria-label="清理后填充学习记录">
+            <span></span>
+          </label>
+        </div>
+
+        <label class="field-label" for="decoyCount">填充数量</label>
+        <div class="count-row">
+          <input id="decoyCount" type="number" min="1" max="18" step="1" inputmode="numeric">
+          <span id="poolSize" class="suffix">最多 18 条</span>
+        </div>
+
+        <button id="saveSettings" class="secondary" type="button">保存触发条件</button>
+      </section>
+
+      <details>
+        <summary>说明与手动操作</summary>
+        <p>到期后会清除当前浏览器配置文件的全部浏览历史。填充记录由浏览器历史 API 写入，不会真的打开网页，也不会清除密码、书签、Cookie 或下载文件。</p>
+        <button id="clearNow" class="danger" type="button">立即按已保存设置清理</button>
+      </details>
+
+      <p id="notice" class="notice" role="status"></p>
+      <p id="error" class="error" role="alert"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
