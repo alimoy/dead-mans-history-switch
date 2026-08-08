@@ -4,7 +4,7 @@
 
 ## 中文
 
-“历史记录死手开关”在本地浏览器扩展环境中运行。
+“青史留名器”在本地浏览器扩展环境中运行。
 
 ### 扩展处理的数据
 
@@ -36,7 +36,7 @@
 
 ## English
 
-History Dead Man's Switch runs locally inside the browser extension environment.
+Qingshi Liuming Qi（青史留名器）runs locally inside the browser extension environment.
 
 ### Data processed
 

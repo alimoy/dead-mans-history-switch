@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "历史记录死手开关",
-  "version": "1.1.0",
-  "description": "在可配置的站点活动超时后清除浏览历史，并可填充公开课、TED 和 AI 学习记录。",
+  "name": "青史留名器",
+  "version": "1.2.0",
+  "description": "按自定义触发条件清理浏览历史，并可留下公开课、TED 和 AI 学习记录。",
   "permissions": [
     "alarms",
     "history",
@@ -14,6 +14,6 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "历史记录死手开关"
+    "default_title": "青史留名器"
   }
 }

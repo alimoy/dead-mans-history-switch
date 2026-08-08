@@ -1,8 +1,8 @@
 {
-  "name": "dead-mans-history-switch",
-  "version": "1.1.0",
+  "name": "qingshi-liuming-qi",
+  "version": "1.2.0",
   "private": true,
-  "description": "A configurable local-only browser history dead man's switch for Chrome and Edge.",
+  "description": "Qingshi Liuming Qi: a configurable local-only browser history cleaner for Chrome and Edge.",
   "scripts": {
     "check": "node --check background.js && node --check popup.js",
     "test": "node tests/background.test.cjs"

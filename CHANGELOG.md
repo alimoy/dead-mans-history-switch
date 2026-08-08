@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here.
 
+## 1.2.0 - 2026-08-09
+
+### Changed
+
+- Renamed the extension to “青史留名器” (Qingshi Liuming Qi).
+- Updated the package name, popup branding, documentation, and repository links.
+
 ## 1.1.0 - 2026-08-08
 
 ### Added

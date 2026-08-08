@@ -42,7 +42,7 @@ const previewState = {
 };
 
 function sendMessage(message) {
-  if (previewMode && !globalThis.chrome?.runtime?.sendMessage) {
+  if (previewMode) {
     return Promise.resolve({ ok: true, state: previewState });
   }
   return chrome.runtime.sendMessage(message).then((response) => {

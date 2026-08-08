@@ -1,8 +1,10 @@
-# 历史记录死手开关
+# 青史留名器
 
 [English](README_EN.md) · [隐私说明](PRIVACY.md) · [更新日志](CHANGELOG.md)
 
-> 一个本地运行的 Chrome / Edge 扩展：当指定网站超过设定时间没有活动时，自动删除当前浏览器配置文件的全部历史记录，并可填充公开课、TED 与 AI 学习页面记录。
+> 让浏览历史“青史留名”的本地 Chrome / Edge 扩展：当指定网站超过设定时间没有活动时，自动删除当前浏览器配置文件的全部历史记录，并可留下公开课、TED 与 AI 学习页面记录。
+
+“青史留名器”取“青史留名”与“清理历史”的双关：它不是死亡检测器，而是一枚由你自己设置触发条件的浏览器隐私计时器。
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-supported-34A853?logo=googlechrome&logoColor=white)
@@ -55,7 +57,7 @@ flowchart LR
 1. 下载本仓库并解压，或者执行：
 
    ```bash
-   git clone https://github.com/alimoy/dead-mans-history-switch.git
+   git clone https://github.com/alimoy/qingshi-liuming-qi.git
    ```
 
 2. Chrome 打开 `chrome://extensions`；Microsoft Edge 打开 `edge://extensions`。

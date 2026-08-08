@@ -1,8 +1,10 @@
-# History Dead Man's Switch
+# Qingshi Liuming Qi（青史留名器）
 
 [简体中文](README.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
 
-> A local-only Chrome / Edge extension that clears the current browser profile's history after a configurable period without activity on selected websites, then optionally adds a set of public-course, TED, and AI-learning URLs.
+> A playfully named, local-only Chrome / Edge extension that clears the current browser profile's history after a configurable period without activity on selected websites, then optionally leaves a set of public-course, TED, and AI-learning URLs.
+
+The Chinese name plays on “leaving one's name in history” and “clearing browser history.” It is not a death detector; it is a user-configurable browser privacy timer.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-supported-34A853?logo=googlechrome&logoColor=white)
@@ -55,7 +57,7 @@ The default configuration monitors `pornhub.com`, triggers after 24 hours withou
 1. Download and extract this repository, or run:
 
    ```bash
-   git clone https://github.com/alimoy/dead-mans-history-switch.git
+   git clone https://github.com/alimoy/qingshi-liuming-qi.git
    ```
 
 2. Open `chrome://extensions` in Chrome or `edge://extensions` in Microsoft Edge.
